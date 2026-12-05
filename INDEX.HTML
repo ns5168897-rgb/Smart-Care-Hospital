@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Care Hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Smart Care Hospital</h1>
+        <h2>Book Your Appointment</h2>
+
+        <form id="appointmentForm">
+
+            <input type="text" id="name"
+            placeholder="Patient Name" required>
+
+            <input type="date" id="dob" required>
+
+            <input type="tel" id="number"
+            placeholder="Mobile Number" required>
+
+            <input type="text" id="address"
+            placeholder="City / Address" required>
+
+            <textarea id="problem"
+            placeholder="Describe Your Problem" required></textarea>
+
+<label>Select Doctor:</label>
+<select id="doctor" required>
+    <option value="">Choose Doctor</option>
+    <option value="General Physician">General Physician</option>
+    <option value="Dentist">Dentist</option>
+    <option value="Cardiologist">Cardiologist</option>
+    <option value="Dermatologist">Dermatologist</option>
+</select>
+
+<label>Appointment Date:</label>
+<input type="date" id="appointmentDate" required>
+
+<label>Appointment Time:</label>
+<input type="time" id="appointmentTime" required>
+
+            <button type="submit">Book Appointment</button>
+
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
